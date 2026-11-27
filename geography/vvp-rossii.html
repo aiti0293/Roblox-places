@@ -50,7 +50,7 @@ ol.plan b{font:700 clamp(28px,3.4vw,48px)/1 var(--display);color:var(--accent);m
 .factor h3{font:700 clamp(22px,2.4vw,34px)/1.2 var(--display);margin:0 0 .6vh}
 .factor p{font-size:clamp(17px,1.75vw,24px);margin:0;max-width:none}
 
-.chart svg{width:100%;height:auto;max-height:62vh;display:block}
+.chart svg{width:100%;height:auto;max-height:46vh;display:block}
 svg text{font-family:var(--body);fill:var(--fg)}
 svg .m{fill:var(--muted)}
 .cap{font-size:clamp(15px,1.5vw,20px);color:var(--muted);margin-top:1.5vh;max-width:none}
@@ -66,6 +66,32 @@ ul.points li{display:flex;gap:20px;font-size:clamp(18px,2vw,27px)}
 ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font:700 clamp(18px,1.8vw,24px) var(--display)}
 .verdict{background:var(--soft);border-radius:16px;padding:3vh 3vw;font-size:clamp(20px,2.4vw,32px);line-height:1.4;max-width:none}
 .verdict b{color:var(--accent)}
+
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:2.5vw;margin-bottom:4vh}
+.tile{background:var(--soft);border-radius:16px;padding:3vh 2vw;display:flex;flex-direction:column;gap:6px}
+.tile b{font:700 clamp(36px,4.6vw,64px)/1 var(--display);color:var(--accent);font-variant-numeric:tabular-nums}
+.tile span{font-size:clamp(16px,1.6vw,22px);color:var(--muted);line-height:1.3}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:2.5vw;margin-bottom:3.5vh}
+.trio div{border-top:5px solid var(--accent);padding-top:2vh}
+.trio h3{font:700 clamp(20px,2.2vw,30px)/1.2 var(--display);margin:0 0 1vh}
+.trio p{font-size:clamp(16px,1.7vw,23px);margin:0}
+.formula{font:700 clamp(28px,4vw,56px)/1.2 var(--display);text-align:center;background:var(--soft);border-radius:16px;padding:2.5vh 2vw;letter-spacing:.02em}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:2vw}
+.groups div{background:var(--soft);border-radius:16px;padding:3vh 1.1vw;min-width:0;display:flex;flex-direction:column;gap:10px}
+.groups h3{font:700 clamp(16px,1.55vw,24px)/1.2 var(--display);overflow-wrap:anywhere;margin:0 0 .5vh;color:var(--accent)}
+.groups span{font-size:clamp(16px,1.6vw,22px);line-height:1.3;padding-left:16px;position:relative}
+.groups span::before{content:"";position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:var(--c2)}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:4vw}
+.duo h2{margin-bottom:2vh;font-size:clamp(28px,3.4vw,46px)}
+.duo p{font-size:clamp(18px,2vw,27px);max-width:none}
+.ex{background:var(--soft);border-left:6px solid var(--c2);border-radius:0 12px 12px 0;padding:2vh 1.6vw;font-size:clamp(17px,1.8vw,24px);line-height:1.4}
+.ex b{display:block;font-size:.75em;letter-spacing:.1em;text-transform:uppercase;color:var(--c2);margin-bottom:4px}
+.note{font-size:clamp(17px,1.9vw,25px);max-width:none;margin-top:1vh}
+.tbl{overflow-x:auto}
+.tbl table{border-collapse:collapse;width:100%;font-size:clamp(16px,1.8vw,24px)}
+.tbl th{text-align:left;color:var(--muted);font-weight:700;font-size:.8em;letter-spacing:.06em;text-transform:uppercase;padding:1.2vh 1vw;border-bottom:2px solid var(--accent)}
+.tbl td{padding:1.4vh 1vw;border-bottom:1px solid var(--line)}
+.tbl td:nth-child(2){font-weight:700;color:var(--accent);white-space:nowrap}
 
 /* Final slide */
 .thanks{align-items:center;text-align:center}
@@ -113,12 +139,12 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
     <div class="tag rise" style="--i:0">Содержание</div>
     <h2 class="rise" style="--i:1">План проекта</h2>
     <ol class="plan">
-      <li class="rise" style="--i:2"><b>1</b>Введение</li>
-      <li class="rise" style="--i:3"><b>2</b>Определение ВВП</li>
-      <li class="rise" style="--i:4"><b>3</b>Что влияет на ВВП: примеры</li>
-      <li class="rise" style="--i:5"><b>4</b>Диаграммы</li>
-      <li class="rise" style="--i:6"><b>5</b>Анализ диаграмм</li>
-      <li class="rise" style="--i:7"><b>6</b>Заключение и вывод</li>
+      <li class="rise" style="--i:2"><b>1</b>Введение: цель и задачи</li>
+      <li class="rise" style="--i:3"><b>2</b>Что такое ВВП и как его считают</li>
+      <li class="rise" style="--i:4"><b>3</b>10 факторов ВВП и примеры</li>
+      <li class="rise" style="--i:5"><b>4</b>Диаграммы и их анализ</li>
+      <li class="rise" style="--i:6"><b>5</b>ВВП по регионам</li>
+      <li class="rise" style="--i:7"><b>6</b>Заключение и выводы</li>
     </ol>
   </div>
 </section>
@@ -127,8 +153,22 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
   <div class="inner wide">
     <div class="tag rise" style="--i:0">1 · Введение</div>
     <h2 class="rise" style="--i:1">Богатая страна или богатая экономика?</h2>
-    <p class="rise" style="--i:2">Россия — самая большая по площади страна мира. У неё огромные запасы нефти, газа, угля, металлов, леса и пресной воды.</p>
-    <p class="rise" style="--i:3">Но богатство недр само по себе не делает страну богатой. Чтобы оценить силу экономики, используют показатель <b>ВВП</b>.</p>
+    <div class="tiles">
+      <div class="tile rise" style="--i:2"><b>17,1</b><span>млн км² — самая большая страна мира</span></div>
+      <div class="tile rise" style="--i:3"><b>146</b><span>млн человек — население</span></div>
+      <div class="tile rise" style="--i:4"><b>№1</b><span>в мире по запасам природного газа</span></div>
+    </div>
+    <p class="rise" style="--i:5">У России огромные запасы нефти, газа, угля, металлов, леса и пресной воды. Но богатство недр само по себе не делает экономику сильной. Чтобы её оценить, используют главный показатель — <b>ВВП</b>.</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="inner wide">
+    <div class="tag rise" style="--i:0">1 · Введение</div>
+    <h2 class="rise" style="--i:1">Актуальность темы</h2>
+    <p class="rise" style="--i:2">За 2019–2025 годы ВВП России дважды падал, три года быстро рос, а в 2025 году рост замедлился до 1%.</p>
+    <p class="rise" style="--i:3">От ВВП зависят зарплаты, цены, рабочие места и жизнь каждой семьи.</p>
+    <p class="verdict rise" style="--i:4"><b>Проблемный вопрос:</b> почему ВВП России растёт неравномерно и от чего зависит его размер?</p>
   </div>
 </section>
 
@@ -137,70 +177,109 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
     <div class="tag rise" style="--i:0">1 · Введение</div>
     <h2 class="rise" style="--i:1">Цель и задачи</h2>
     <div class="pair">
-      <div class="rise" style="--i:2"><h3>Цель</h3><p>Выяснить, какие факторы влияют на ВВП России.</p></div>
-      <div class="rise" style="--i:3"><h3>Задачи</h3><p>Дать определение ВВП, привести примеры факторов, построить диаграммы по данным Росстата, проанализировать их и сделать вывод.</p></div>
+      <div class="rise" style="--i:2"><h3>Цель</h3><p>Выявить факторы, влияющие на ВВП России, и показать их действие на конкретных примерах.</p></div>
+      <div class="rise" style="--i:3"><h3>Задачи</h3><p>1. Изучить понятие ВВП.<br>2. Определить факторы и привести примеры.<br>3. Собрать статистику и построить диаграммы.<br>4. Проанализировать их и сделать выводы.</p></div>
     </div>
+    <p class="cap rise" style="--i:4"><b>Объект:</b> экономика России. <b>Предмет:</b> факторы ВВП. <b>Методы:</b> изучение литературы, статистический, сравнительный, картографический.</p>
   </div>
 </section>
 
 <section class="slide">
   <div class="inner">
-    <div class="tag rise" style="--i:0">2 · Определение</div>
+    <div class="tag rise" style="--i:0">2 · Понятие ВВП</div>
     <h2 class="rise" style="--i:1">Что такое ВВП</h2>
-    <p class="def rise" style="--i:2"><b>ВВП</b> — это общая стоимость всех конечных товаров и услуг, произведённых в стране за один год.</p>
-    <div class="pair">
-      <div class="rise" style="--i:3"><h3>Номинальный ВВП</h3><p>В ценах текущего года, в рублях. Растёт и от производства, и от роста цен.</p></div>
-      <div class="rise" style="--i:4"><h3>Реальный ВВП</h3><p>Без учёта роста цен. Показывает, стала ли страна производить больше.</p></div>
+    <p class="def rise" style="--i:2"><b>ВВП</b> — это рыночная стоимость всех конечных товаров и услуг, произведённых на территории страны за год.</p>
+    <p class="rise" style="--i:3" >«Конечные» значит готовые: в ВВП считают стоимость хлеба, а пшеницу и муку для него отдельно не считают. В России ВВП рассчитывает <b>Росстат</b>.</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="inner">
+    <div class="tag rise" style="--i:0">2 · Понятие ВВП</div>
+    <h2 class="rise" style="--i:1">Как считают ВВП</h2>
+    <div class="trio">
+      <div class="rise" style="--i:2"><h3>Производственный метод</h3><p>Складывают стоимость, созданную всеми отраслями.</p></div>
+      <div class="rise" style="--i:3"><h3>По расходам</h3><p>Складывают, на что тратят деньги люди, фирмы и государство.</p></div>
+      <div class="rise" style="--i:4"><h3>По доходам</h3><p>Складывают зарплаты, прибыль компаний и налоги.</p></div>
+    </div>
+    <div class="formula rise" style="--i:5">ВВП = C + I + G + (X − M)</div>
+    <p class="cap rise" style="--i:6">C — расходы населения, I — инвестиции, G — расходы государства, X — экспорт, M — импорт.</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="inner">
+    <div class="tag rise" style="--i:0">2 · Понятие ВВП</div>
+    <h2 class="rise" style="--i:1">Виды ВВП и место России в мире</h2>
+    <div class="tiles">
+      <div class="tile rise" style="--i:2"><b>213,5</b><span>трлн руб. — номинальный ВВП 2025 года</span></div>
+      <div class="tile rise" style="--i:3"><b>+1,0%</b><span>рост реального ВВП в 2025 году</span></div>
+      <div class="tile rise" style="--i:4"><b>≈1,46</b><span>млн руб. ВВП на одного жителя в год</span></div>
+    </div>
+    <p class="rise" style="--i:5"><b>По паритету покупательной способности</b> Россия входит в пятёрку крупнейших экономик мира после Китая, США и Индии (Всемирный банк, МВФ).</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="inner">
+    <div class="tag rise" style="--i:0">3 · Факторы</div>
+    <h2 class="rise" style="--i:1">10 факторов в 5 группах</h2>
+    <div class="groups">
+      <div class="rise" style="--i:2"><h3>Природные</h3><span>Природные ресурсы</span><span>Мировые цены на сырьё</span></div>
+      <div class="rise" style="--i:3"><h3>Географические</h3><span>ЭГП и территория</span><span>Транспорт</span></div>
+      <div class="rise" style="--i:4"><h3>Демографические</h3><span>Население и труд</span><span>Образование и технологии</span></div>
+      <div class="rise" style="--i:5"><h3>Хозяйственные</h3><span>Промышленность</span><span>Сельское хозяйство</span></div>
+      <div class="rise" style="--i:6"><h3>Политические</h3><span>Торговля и санкции</span><span>Государство и ЦБ</span></div>
     </div>
   </div>
 </section>
 
 <section class="slide">
   <div class="inner">
-    <div class="tag rise" style="--i:0">3 · Примеры</div>
-    <h2 class="rise" style="--i:1">Что влияет на ВВП</h2>
-    <div class="factors">
-      <div class="factor rise" style="--i:2">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="16" y="6" width="12" height="30" rx="2" fill="#d0902f"/><rect x="10" y="34" width="24" height="5" fill="#17201d"/></svg>
-        <div><h3>Природные ресурсы</h3><p>Нефть, газ, уголь, металлы: около 13% ВВП. Главный район добычи — Западная Сибирь.</p></div>
-      </div>
-      <div class="factor rise" style="--i:3">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M4 36 C14 24 20 30 26 18 S38 10 40 6" fill="none" stroke="#c4493b" stroke-width="3"/><circle cx="40" cy="6" r="3" fill="#c4493b"/></svg>
-        <div><h3>Мировые цены</h3><p>Дорогая нефть — больше денег от экспорта. В 2020 году цены упали, и ВВП снизился.</p></div>
-      </div>
-      <div class="factor rise" style="--i:4">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="18" width="10" height="20" fill="#1f7a63"/><rect x="18" y="10" width="10" height="28" fill="#1f7a63"/><rect x="30" y="22" width="8" height="16" fill="#1f7a63"/></svg>
-        <div><h3>Промышленность</h3><p>Обрабатывающие производства — крупнейшая отрасль: машиностроение, металлургия, химия.</p></div>
-      </div>
-      <div class="factor rise" style="--i:5">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="15" cy="14" r="6" fill="#7b5cb0"/><circle cx="30" cy="14" r="6" fill="#7b5cb0"/><path d="M4 38 C4 26 26 26 26 38 Z M19 38 C19 26 41 26 41 38 Z" fill="#7b5cb0"/></svg>
-        <div><h3>Население и труд</h3><p>Около 146 млн человек. Нехватка работников сдерживает рост.</p></div>
-      </div>
+    <div class="tag rise" style="--i:0">3 · Факторы 1–2</div>
+    <div class="duo">
+      <div class="rise" style="--i:1"><h2>Природные ресурсы</h2><p>Добыча полезных ископаемых даёт около 13% ВВП и около трети доходов федерального бюджета.</p><div class="ex"><b>Пример</b>ХМАО даёт около 40% нефти России, Ямал — более 80% газа, Кузбасс — около половины угля.</div></div>
+      <div class="rise" style="--i:2"><h2>Мировые цены</h2><p>Дорогая нефть — больше денег от экспорта, крепче рубль, больше инвестиций.</p><div class="ex"><b>Пример</b>В апреле 2020 года нефть Brent подешевела ниже $20 за баррель. ВВП в 2020 году упал на 2,7%.</div></div>
     </div>
   </div>
 </section>
 
 <section class="slide">
   <div class="inner">
-    <div class="tag rise" style="--i:0">3 · Примеры</div>
-    <h2 class="rise" style="--i:1">Что влияет на ВВП</h2>
-    <div class="factors">
-      <div class="factor rise" style="--i:2">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M2 32 H42 M2 38 H42" stroke="#17201d" stroke-width="2"/><g stroke="#66736e" stroke-width="2"><path d="M8 32 V38 M18 32 V38 M28 32 V38 M38 32 V38"/></g><rect x="8" y="16" width="22" height="12" rx="2" fill="#d0902f"/><circle cx="13" cy="30" r="2" fill="#17201d"/><circle cx="25" cy="30" r="2" fill="#17201d"/></svg>
-        <div><h3>Транспорт и территория</h3><p>Большие расстояния и холодный климат делают перевозки дорогими.</p></div>
-      </div>
-      <div class="factor rise" style="--i:3">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="16" fill="none" stroke="#1f7a63" stroke-width="3"/><path d="M6 22 H38 M22 6 C14 14 14 30 22 38 C30 30 30 14 22 6" fill="none" stroke="#1f7a63" stroke-width="2"/></svg>
-        <div><h3>Санкции и торговля</h3><p>После 2022 года экспорт развернулся в Азию: Китай, Индия.</p></div>
-      </div>
-      <div class="factor rise" style="--i:4">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="14" width="32" height="24" fill="none" stroke="#17201d" stroke-width="2"/><path d="M4 14 L22 4 L40 14" fill="none" stroke="#17201d" stroke-width="2"/><g fill="#66736e"><rect x="11" y="18" width="4" height="16"/><rect x="20" y="18" width="4" height="16"/><rect x="29" y="18" width="4" height="16"/></g></svg>
-        <div><h3>Государство</h3><p>Госзаказы, расходы бюджета, ключевая ставка ЦБ. Высокая ставка замедляет рост.</p></div>
-      </div>
-      <div class="factor rise" style="--i:5">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 40 V18" stroke="#1f7a63" stroke-width="3"/><path d="M22 24 C12 24 8 16 8 10 C16 10 22 16 22 24 Z M22 20 C30 20 36 14 36 6 C28 6 22 12 22 20 Z" fill="#1f7a63"/></svg>
-        <div><h3>Сельское хозяйство</h3><p>Россия — крупнейший экспортёр пшеницы. Урожай зависит от погоды на Юге и в Черноземье.</p></div>
-      </div>
+    <div class="tag rise" style="--i:0">3 · Факторы 3–4</div>
+    <div class="duo">
+      <div class="rise" style="--i:1"><h2>ЭГП и территория</h2><p>Выход к трём океанам и граница с 14 странами помогают торговле. Но около 65% территории — вечная мерзлота, и всё на Севере стоит дороже.</p><div class="ex"><b>Пример</b>Северный морской путь — самый короткий путь из Европы в Азию, но для него нужны атомные ледоколы.</div></div>
+      <div class="rise" style="--i:2"><h2>Население и труд</h2><p>Больше работников и выше их квалификация — больше продукции. Сибирь и Дальний Восток заселены слабо.</p><div class="ex"><b>Пример</b>Безработица в 2024–2025 годах упала до рекордных 2–2,5%. Заводам не хватает людей, и рост замедлился.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="inner">
+    <div class="tag rise" style="--i:0">3 · Факторы 5–6</div>
+    <div class="duo">
+      <div class="rise" style="--i:1"><h2>Промышленность</h2><p>Обрабатывающие производства — крупнейшая отрасль, около 15% ВВП. Переработка даёт больше, чем продажа сырья.</p><div class="ex"><b>Пример</b>Металлургия Урала (Магнитогорск, Челябинск), автозаводы Поволжья (Тольятти, Набережные Челны).</div></div>
+      <div class="rise" style="--i:2"><h2>Сельское хозяйство</h2><p>Около 4% ВВП, но урожай сильнее всего зависит от климата и погоды.</p><div class="ex"><b>Пример</b>В 2022 году рекордный урожай зерна — около 157 млн т. В 2024 году заморозки и засуха на Юге снизили сбор.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="inner">
+    <div class="tag rise" style="--i:0">3 · Факторы 7–8</div>
+    <div class="duo">
+      <div class="rise" style="--i:1"><h2>Транспорт</h2><p>Связывает районы добычи, переработки и потребления. Транспорт и хранение — около 7% ВВП.</p><div class="ex"><b>Пример</b>БАМ и Транссиб, газопровод «Сила Сибири» в Китай, трасса М-12 «Восток», коридор «Север — Юг».</div></div>
+      <div class="rise" style="--i:2"><h2>Торговля и санкции</h2><p>Экспорт увеличивает ВВП, разрыв торговых связей его снижает.</p><div class="ex"><b>Пример</b>Санкции 2022 года: ВВП −1,2%. Экспорт развернули в Китай и Индию, и в 2023 году рост вернулся (+3,6%).</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="inner">
+    <div class="tag rise" style="--i:0">3 · Факторы 9–10</div>
+    <div class="duo">
+      <div class="rise" style="--i:1"><h2>Государство и ЦБ</h2><p>Расходы бюджета ускоряют рост. Высокая ключевая ставка делает кредиты дорогими и замедляет его.</p><div class="ex"><b>Пример</b>Госрасходы подняли рост до 4,3% в 2024 году. Ставка 21% (окт. 2024 — июнь 2025) замедлила его до 1%.</div></div>
+      <div class="rise" style="--i:2"><h2>Технологии и образование</h2><p>Новые технологии позволяют тем же людям производить больше. При нехватке кадров это особенно важно.</p><div class="ex"><b>Пример</b>Рост ИТ-отрасли («Госуслуги», банковские приложения), импортозамещение, Росатом строит АЭС за рубежом.</div></div>
     </div>
   </div>
 </section>
@@ -209,8 +288,9 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
   <div class="inner">
     <div class="tag rise" style="--i:0">4 · Диаграммы · Рисунок 1</div>
     <h2 class="rise" style="--i:1">ВВП России в рублях</h2>
-    <div class="chart"><svg id="ch1" viewBox="0 0 800 380" role="img" aria-label="Номинальный ВВП России 2019–2024, трлн рублей"></svg></div>
+    <div class="chart"><svg id="ch1" viewBox="0 0 800 380" role="img" aria-label="Номинальный ВВП России 2019–2025, трлн рублей"></svg></div>
     <p class="cap">Номинальный ВВП, трлн рублей. Источник: Росстат (2025 — первая оценка), значения округлены.</p>
+    <p class="note rise" style="--i:8"><b>Анализ:</b> за 6 лет ВВП почти удвоился и в 2024 году впервые превысил 200 трлн. Большая часть роста — инфляция.</p>
   </div>
 </section>
 
@@ -219,7 +299,8 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
     <div class="tag rise" style="--i:0">4 · Диаграммы · Рисунок 2</div>
     <h2 class="rise" style="--i:1">Реальный рост ВВП по годам</h2>
     <div class="chart"><svg id="ch2" viewBox="0 0 800 380" role="img" aria-label="Реальный рост ВВП России, процент к предыдущему году"></svg></div>
-    <p class="cap">Рост к предыдущему году, %. Источник: Росстат; 2025 — оценка.</p>
+    <p class="cap">Рост к предыдущему году, %. Источник: Росстат; 2025 — первая оценка.</p>
+    <p class="note rise" style="--i:9"><b>Анализ:</b> спады вызывали внешние события (пандемия, нефть, санкции), а скорость роста — решения государства и ЦБ.</p>
   </div>
 </section>
 
@@ -229,6 +310,28 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
     <h2 class="rise" style="--i:1">Из чего состоит ВВП</h2>
     <div class="chart"><svg id="ch3" viewBox="0 0 800 380" role="img" aria-label="Структура ВВП России по отраслям"></svg></div>
     <p class="cap">Доли отраслей в ВВП, примерно, %.</p>
+    <p class="note rise" style="--i:11"><b>Анализ:</b> добыча сырья — 13% ВВП, но от неё зависят транспорт, торговля и переработка.</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="inner">
+    <div class="tag rise" style="--i:0">5 · Регионы</div>
+    <h2 class="rise" style="--i:1">Где создаётся ВВП</h2>
+    <div class="tbl rise" style="--i:2">
+      <table>
+        <thead><tr><th>Регион</th><th>Доля в сумме ВРП</th><th>Почему</th></tr></thead>
+        <tbody>
+          <tr><td>Москва</td><td>около 1/5</td><td>Финансы, торговля, штаб-квартиры компаний</td></tr>
+          <tr><td>Санкт-Петербург</td><td>около 6%</td><td>Порт, промышленность, услуги</td></tr>
+          <tr><td>Московская обл.</td><td>около 5%</td><td>Промышленность, логистика</td></tr>
+          <tr><td>ХМАО — Югра</td><td>около 4–5%</td><td>Добыча нефти</td></tr>
+          <tr><td>Ямало-Ненецкий АО</td><td>около 3–4%</td><td>Добыча газа, СПГ</td></tr>
+          <tr><td>Татарстан</td><td>около 3%</td><td>Нефть, нефтехимия, КАМАЗ</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cap rise" style="--i:3">Доли примерные. Больше всего дают крупнейшие города и нефтегазовые регионы.</p>
   </div>
 </section>
 
@@ -238,8 +341,9 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
     <h2 class="rise" style="--i:1">Что показывают диаграммы</h2>
     <ul class="points">
       <li class="rise" style="--i:2"><span class="dot">1</span><span>В рублях ВВП вырос почти в 2 раза: со 110 до 213,5 трлн. Часть роста — это инфляция.</span></li>
-      <li class="rise" style="--i:3"><span class="dot">2</span><span>Спады в 2020 (−2,7%) и 2022 (−1,2%) — пандемия, дешёвая нефть и санкции. В 2021, 2023 и 2024 — быстрый рост. В 2025 рост замедлился до ~1%.</span></li>
+      <li class="rise" style="--i:3"><span class="dot">2</span><span>Спады в 2020 (−2,7%) и 2022 (−1,2%) — пандемия, дешёвая нефть и санкции. В 2021, 2023 и 2024 — быстрый рост. В 2025 рост замедлился до 1%.</span></li>
       <li class="rise" style="--i:4"><span class="dot">3</span><span>Крупнейшие отрасли — промышленность, торговля и добыча ресурсов. Экономика сильно зависит от сырья.</span></li>
+      <li class="rise" style="--i:5"><span class="dot">4</span><span>ВВП создаётся неравномерно: Москва даёт около пятой части, нефтегазовые округа — заметную долю при малом населении.</span></li>
     </ul>
   </div>
 </section>
@@ -247,9 +351,34 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
 <section class="slide">
   <div class="inner">
     <div class="tag rise" style="--i:0">6 · Заключение</div>
-    <h2 class="rise" style="--i:1">Заключение и вывод</h2>
-    <p class="rise" style="--i:2">Экономика России растёт, но неровно: годы спада сменяются годами подъёма.</p>
+    <h2 class="rise" style="--i:1">Выводы</h2>
+    <ul class="points">
+      <li class="rise" style="--i:2"><span class="dot">1</span><span>Главные факторы — природные ресурсы и мировые цены на нефть и газ.</span></li>
+      <li class="rise" style="--i:3"><span class="dot">2</span><span>Сильно влияет политика: санкции снизили ВВП, госрасходы ускорили рост.</span></li>
+      <li class="rise" style="--i:4"><span class="dot">3</span><span>Нехватка работников сейчас сдерживает рост экономики.</span></li>
+      <li class="rise" style="--i:5"><span class="dot">4</span><span>ЭГП даёт выход к рынкам Европы и Азии, но расстояния и климат удорожают хозяйство.</span></li>
+      <li class="rise" style="--i:6"><span class="dot">5</span><span>ВВП распределён по регионам неравномерно.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="inner">
+    <div class="tag rise" style="--i:0">6 · Заключение</div>
+    <h2 class="rise" style="--i:1">Итоговый вывод</h2>
+    <p class="rise" style="--i:2" >Экономика России растёт, но неровно: годы спада сменяются годами подъёма.</p>
     <p class="verdict rise" style="--i:3"><b>Вывод:</b> сильнее всего на ВВП России влияют <b>природные ресурсы и мировые цены на нефть и газ</b>, а также промышленность, рабочая сила, транспорт, санкции и решения государства. Для стабильного роста России важно развивать переработку, технологии и транспорт и меньше зависеть от сырья.</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="inner">
+    <div class="tag rise" style="--i:0">Источники информации</div>
+    <h2 class="rise" style="--i:1">Использованные источники</h2>
+    <div class="pair">
+      <div class="rise" style="--i:2"><h3>Учебные и статистические</h3><p>Учебник и атлас «География», 10–11 классы<br>Росстат — rosstat.gov.ru<br>Банк России — cbr.ru</p></div>
+      <div class="rise" style="--i:3"><h3>Международные и СМИ</h3><p>Всемирный банк, МВФ<br>РБК, Интерфакс, ТКС.ру</p></div>
+    </div>
   </div>
 </section>
 
@@ -257,7 +386,7 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
   <canvas id="confetti" aria-hidden="true"></canvas>
   <div class="inner">
     <h2 class="thx" id="thx" aria-label="Спасибо за внимание!"></h2>
-    <p class="sub rise" style="--i:14">Источники: Росстат (rosstat.gov.ru), учебник географии, 10 класс</p>
+    <p class="sub rise" style="--i:14">Проект по географии · 10 класс</p>
   </div>
 </section>
 
@@ -266,7 +395,7 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
 <div class="hint">← → или пробел — листать</div>
 <div class="nav">
   <button id="prevBtn" aria-label="Предыдущий слайд">←</button>
-  <span class="count" id="count">1 / 13</span>
+  <span class="count" id="count"></span>
   <button id="nextBtn" aria-label="Следующий слайд">→</button>
 </div>
 
