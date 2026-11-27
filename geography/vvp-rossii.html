@@ -210,7 +210,7 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
     <div class="tag rise" style="--i:0">4 · Диаграммы · Рисунок 1</div>
     <h2 class="rise" style="--i:1">ВВП России в рублях</h2>
     <div class="chart"><svg id="ch1" viewBox="0 0 800 380" role="img" aria-label="Номинальный ВВП России 2019–2024, трлн рублей"></svg></div>
-    <p class="cap">Номинальный ВВП, трлн рублей. Источник: Росстат, значения округлены.</p>
+    <p class="cap">Номинальный ВВП, трлн рублей. Источник: Росстат (2025 — первая оценка), значения округлены.</p>
   </div>
 </section>
 
@@ -237,7 +237,7 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
     <div class="tag rise" style="--i:0">5 · Анализ</div>
     <h2 class="rise" style="--i:1">Что показывают диаграммы</h2>
     <ul class="points">
-      <li class="rise" style="--i:2"><span class="dot">1</span><span>В рублях ВВП вырос почти в 2 раза: со 110 до 200 трлн. Часть роста — это инфляция.</span></li>
+      <li class="rise" style="--i:2"><span class="dot">1</span><span>В рублях ВВП вырос почти в 2 раза: со 110 до 213,5 трлн. Часть роста — это инфляция.</span></li>
       <li class="rise" style="--i:3"><span class="dot">2</span><span>Спады в 2020 (−2,7%) и 2022 (−1,2%) — пандемия, дешёвая нефть и санкции. В 2021, 2023 и 2024 — быстрый рост. В 2025 рост замедлился до ~1%.</span></li>
       <li class="rise" style="--i:4"><span class="dot">3</span><span>Крупнейшие отрасли — промышленность, торговля и добыча ресурсов. Экономика сильно зависит от сырья.</span></li>
     </ul>
@@ -277,7 +277,7 @@ ul.points .dot{flex:none;width:clamp(44px,4vw,58px);height:clamp(44px,4vw,58px);
   function fmt(v){return String(v).replace(".",",");}
 
   // Рисунок 1
-  var d1=[["2019",109.6],["2020",107.7],["2021",135.8],["2022",155.4],["2023",172.1],["2024",201.2]];
+  var d1=[["2019",109.6],["2020",107.7],["2021",135.8],["2022",155.4],["2023",172.1],["2024",201.2],["2025",213.5]];
   var s=document.getElementById("ch1"),L=70,R=780,T=40,B=330,max=250;
   function y1(v){return B-(v/max)*(B-T);}
   for(var t=0;t<=max;t+=50){el(s,"line",{x1:L,x2:R,y1:y1(t),y2:y1(t),stroke:"#edf1ef","stroke-width":2});el(s,"text",{x:L-12,y:y1(t)+6,"text-anchor":"end","font-size":18,class:"m"},t);}
